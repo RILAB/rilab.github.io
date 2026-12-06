@@ -174,3 +174,9 @@ img {
     height: 140px !important;
   }
 }
+
+.navbar-brand {
+  padding-left: 62px;
+  background: url("images/cornkey_nav.png") no-repeat 12px center;
+  background-size: 44px auto;
+}
