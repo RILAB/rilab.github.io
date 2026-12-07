@@ -180,7 +180,7 @@ publications:
   - doi: 10.1038/s41588-025-02246-7
     preprint_doi: 10.1101/2023.08.08.551183
     lab_authors:
-      - S. Snodgrass
+      - S. J. Snodgrass
   
   # A happy accident: a novel turfgrass reference genome
   # Authors: Alyssa R Phillips, Arun S Seetharam, Patrice S Albert, Taylor AuBuchon-Elder, James A Birchler, Edward S Buckler, Lynn J Gillespie, Matthew B Hufford, Victor Llaca, Maria Cinta Romay, Robert J Soreng, Elizabeth A Kellogg, Jeffrey Ross-Ibarra
@@ -577,10 +577,10 @@ publications:
   - doi: 10.1073/pnas.2503748122
     preprint_doi: 10.1101/2024.12.02.626434
     lab_authors:
-      - R.A. Fairbanks
+      - R. A. Fairbanks
     corresponding_authors:
       - J. Ross-Ibarra
-      - R.A. Fairbanks
+      - R. A. Fairbanks
 
   # Conflict over fertilization underlies the transient evolution of reinforcement
   # Authors: Catherine A. Rushworth, Alison M. Wardlaw, Jeffrey Ross-Ibarra, Yaniv Brandvain
