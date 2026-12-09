@@ -123,7 +123,7 @@ plot_df <- alumni %>%
     current = trimws(paste(position, ifelse(position != "" & institution != "", ", ", ""), institution, sep = "")),
     label = ifelse(current != "", paste0(name, "\n", current), name),
     country = maps::map.where("world", lon, lat),
-    in_us = coalesce(country == "USA",
+    in_us = coalesce(sub(":.*", "", country) == "USA",  # islands come back as "USA:New York:Long Island"
                      between(lon, -125, -66) & between(lat, 24, 50))  # coastal points
   )
 
@@ -138,6 +138,9 @@ label_size <- if (collapse_us) 3 else 2.6
 p <- ggplot() +
   geom_polygon(data = world, aes(long, lat, group = group),
                fill = "grey92", color = "grey75", linewidth = 0.15) +
+  {if (region == "usa")
+    geom_polygon(data = map_data("state"), aes(long, lat, group = group),
+                 fill = NA, color = "grey75", linewidth = 0.15)} +
   geom_point(data = plot_df, aes(lon, lat, color = type), size = 1.8) +
   geom_text_repel(
     data = label_df, aes(lon, lat, label = label, color = type),
