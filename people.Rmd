@@ -100,29 +100,3 @@ format_list(visiting)
 fellow <- read.csv("data/people_fellow.csv", stringsAsFactors = FALSE)
 format_list(fellow)
 ```
-
-### Current Collaborators
-
-```{r people_collab, results='asis', echo=FALSE}
-collab <- read.csv("data/people_collaborators.csv", stringsAsFactors = FALSE)
-for (group in unique(collab$group)) {
-  cat(sprintf("**%s**\n\n", group))
-  subset <- collab[collab$group == group, ]
-  for (i in seq_len(nrow(subset))) {
-    name <- subset$name[i]
-    url <- subset$url[i]
-    note <- subset$note[i]
-    label <- if (!is.na(url) && nzchar(url)) {
-      sprintf("<a href=\"%s\">%s</a>", url, name)
-    } else {
-      name
-    }
-    if (!is.na(note) && nzchar(note)) {
-      cat(sprintf("- %s %s\n", label, note))
-    } else {
-      cat(sprintf("- %s\n", label))
-    }
-  }
-  cat("\n")
-}
-```
