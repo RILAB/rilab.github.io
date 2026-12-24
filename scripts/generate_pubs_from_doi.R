@@ -316,6 +316,9 @@ build_pub_row <- function(entry, record, override = list()) {
   } else {
     ""
   }
+  github_urls <- unlist(override[["github_url"]] %||% list(), use.names = FALSE)
+  github_urls <- github_urls[nzchar(trimws(github_urls))]
+  github_link <- paste0(sprintf(" [[github](%s)]", github_urls), collapse = "")
   data_urls <- unlist(override[["data_url"]] %||% list(), use.names = FALSE)
   data_urls <- data_urls[nzchar(trimws(data_urls))]
   data_labels <- if (length(data_urls) > 1L) paste("data", seq_along(data_urls)) else "data"
@@ -323,7 +326,7 @@ build_pub_row <- function(entry, record, override = list()) {
 
   details <- paste0(
     "<details>\n",
-    "<summary> [", title, "](https://doi.org/", title_link_doi, ")", preprint_link, data_link, "  \n",
+    "<summary> [", title, "](https://doi.org/", title_link_doi, ")", preprint_link, github_link, data_link, "  \n",
     authors, "\n",
     "</summary>\n",
     "<p style=\"margin-left: 30px\">\n",
@@ -415,7 +418,8 @@ parse_pubs_yaml <- function(pubs_file) {
       author_display      = pub[["author_display"]] %||% NULL,
       author_overrides    = pub[["author_overrides"]] %||% NULL,
       title_doi           = pub[["title_doi"]] %||% NULL,
-      data_url            = pub[["data_url"]] %||% NULL
+      data_url            = pub[["data_url"]] %||% NULL,
+      github_url          = pub[["github_url"]] %||% NULL
     )
   }
 

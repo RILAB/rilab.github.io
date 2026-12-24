@@ -34,21 +34,21 @@ Y. Wang, R. Mao, Y. Liu, X. Guo, ...[19 authors]..., J. Yan<sup>&dagger;</sup>, 
 Abstract The domestication of maize from teosinte involved dramatic remodeling of the ear, yet the cellular and genetic bases of this transformation remain unclear. Here, we generate a single-nucleus and spatial transcriptome atlas of developing maize and teosinte ears. Comparative analysis reveals divergence in cob-associated cell types, with enhanced cytokinin signaling and reduced growth-inhibitory signals collectively driving cob thickening and enlargement in maize. We further demonstrate that domestication expanded the spatial expression domain of key transcription factors in maize meristem cells, enhancing the potential for increasing kernel number. Additionally, we verified a major domestication gene, ZmSPD1 , in which two nonsynonymous SNPs differentiate maize from teosinte and alter jasmonic acid (JA) levels in the ear, thereby suppressing spikelet abortion to effectively double kernel production. These findings provide a cell-resolved mechanistic framework for how cob architecture and kernel number were shaped during maize domestication, offering new insights into the formation of key agronomic traits.
 </p></details><p></p>
 <details>
-<summary> [The origins and adaptive consequences of polyploidy in a dominant prairie grass](https://doi.org/10.1101/2025.11.25.690567) [[preprint](https://doi.org/10.1101/2025.11.25.690567)]  
+<summary> [The origins and adaptive consequences of polyploidy in a dominant prairie grass](https://doi.org/10.1101/2025.11.25.690567) [[preprint](https://doi.org/10.1101/2025.11.25.690567)] [[github](https://github.com/phillipsar2/andro_snakemake)]  
 **A. R. Phillips<sup>&dagger;</sup>**, T. AuBuchon-Elder, K. Barry, M. Stitzer, ...[20 authors including **E. Cryan**, **J. Porter**, **B. Solomon**]..., S. Flint-Garcia, M. C. Romay, E. A. Kellogg, **J. Ross-Ibarra<sup>&dagger;</sup>**
 </summary>
 <p style="margin-left: 30px">
 Abstract Polyploidy is ubiquitous across North American prairies, which provide essential ecosystem services and rich soil for agriculture. Yet the mechanism driving polyploid abundance is unclear. Multiple hypotheses have been proposed including polyploid abundance is proportional to the opportunity for whole genome duplication (WGD), and WGD alters phenotypes that may increase fitness. We tested these two hypotheses together in the mixed-ploidy species Andropogon gerardi , a dominant grass species in endangered North American tallgrass prairies. Leveraging a novel, phased allopolyploid reference genome, we found the A. gerardi hexaploid arose after the C 4 grassland expansion in the early Pleistocene, when glacial cycles likely increased secondary contact between the diploid progenitors. We sequenced A. gerardi from 25 popula-tions and examined cytotype performance and morphology in a controlled environment to investigate the consequences of the contemporary mixed-ploidy populations. We found the 9 x A. gerardi cytotype is a neopolyploid and a result of recurrent WGD events. Further, we demonstrate the 9 x neopolyploids have greater growth and a decreased stomatal pore index, which is adaptive in xeric climates where the 9 x cy-totype is most common. Together, our results support both hypotheses for polyploid abundance in North America: WGD is a product of opportunity and can have immediate fitness consequences. Although the changes to fitness may provide an advantage to 9 x A. gerardi , the establishment of 9 x may lower overall population fitness due to the lower reproductive viability of 9 x individuals. Significance statement Polyploid species are abundant in North American prairies and make up many of the dominant species in the ecosystem. This prominence could be a result of whole genome duplication conferring an advantage that increases the frequency of polyploids or could simply indicate that the opportunity for whole genome duplication is higher in this ecosystem, or both. Through examining three polyploidization events in A. gerardi , the dominant species in endangered tallgrass North American prairies, we found whole genome duplication is both surprisingly common and confers traits that are beneficial in some environments.
 </p></details><p></p>
 <details>
-<summary> [Genome-wide selection on transposable elements in maize](https://doi.org/10.1101/2025.09.16.676665) [[preprint](https://doi.org/10.1101/2025.09.16.676665)]  
+<summary> [Genome-wide selection on transposable elements in maize](https://doi.org/10.1101/2025.09.16.676665) [[preprint](https://doi.org/10.1101/2025.09.16.676665)] [[github](https://github.com/beibeiliu1008/TE_Evo)] [[github](https://github.com/reginaanne/transposable_element_ages_selection)]  
 **B. Liu<sup>&dagger;</sup>**, M. Munasinghe, **R. A. Fairbanks**, C. N. Hirsch, **J. Ross-Ibarra<sup>&dagger;</sup>**
 </summary>
 <p style="margin-left: 30px">
 ABSTRACT While most evolutionary research has focused on single nucleotide polymorphisms (SNPs), transposable elements (TEs) represent a major but understudied source of mutations that can influence organismal fitness. Previous studies on TEs often overlook the mechanisms and rates of transposition, rely on short-read sequencing that limits TE detection, or focus on small genomes such as Arabidopsis or Drosophila . In this study, we leveraged high-quality, long-read genome assemblies from 26 maize inbreds to investigate natural selection on TEs. We developed a novel and interpretable method, Φ SFS , which incorporates TE age and improves resolution for detecting selection. Using this approach, we identified key factors influencing selection on TEs: (1) the distance to the nearest gene, (2) the pre-insertion DNA methylation level at the insertion site, and (3) intrinsic TE characteristics, including copy number and expression level. This work represents the first application of long-read genome assemblies to study TE selection in a major crop species with a typical plant genome size. Our Φ SFS method offers a broadly applicable framework for detecting selection on TEs, and the factors uncovered provide new insights into the evolutionary dynamics and trade-offs between TEs and host genes.
 </p></details><p></p>
 <details>
-<summary> [Extensive genome evolution distinguishes maize within a stable tribe of grasses](https://doi.org/10.1101/2025.01.22.633974) [[preprint](https://doi.org/10.1101/2025.01.22.633974)]  
+<summary> [Extensive genome evolution distinguishes maize within a stable tribe of grasses](https://doi.org/10.1101/2025.01.22.633974) [[preprint](https://doi.org/10.1101/2025.01.22.633974)] [[github](https://github.com/HuffordLab/panand_genome_evolution)] [[github](https://github.com/mcstitzer/panand_assemblies)]  
 M. C. Stitzer, A. S. Seetharam, A. Scheben, S. K. Hsu, ...[35 authors including **A. R. Phillips**, **J. Ross-Ibarra**]..., M. C. Romay, E. A. Kellogg, E. S. Buckler, M. B. Hufford
 </summary>
 <p style="margin-left: 30px">
@@ -58,7 +58,7 @@ Abstract Over the last 20 million years, the Andropogoneae tribe of grasses has 
 ### 2026
 
 <details>
-<summary> [Maize genetic diversity is largely unstructured by human ethnolinguistic diversity in its center of origin](https://doi.org/10.1073/pnas.2603915123) [[preprint](https://doi.org/10.64898/2026.02.02.703385)]  
+<summary> [Maize genetic diversity is largely unstructured by human ethnolinguistic diversity in its center of origin](https://doi.org/10.1073/pnas.2603915123) [[preprint](https://doi.org/10.64898/2026.02.02.703385)] [[github](https://github.com/Snodgras/maize-human-procrustes)] [[github](https://github.com/liforrest6/maize-linguistics)]  
 **S. J. Snodgrass<sup>&ast;</sup><sup>&dagger;</sup>**, **F. Li<sup>&ast;</sup><sup>&dagger;</sup>**, **S. Mambakkam**, S. G. Medina-Muñoz, ...[7 authors including **L. Sparreo**, **M. Menon**, **C. Perez**]..., A. Moreno-Estrada, D. E. Runcie, G. Coop, **J. Ross-Ibarra<sup>&dagger;</sup>**
 </summary>
 <p style="margin-left: 30px">
@@ -72,7 +72,7 @@ S. Perez-Limón, A. L. Alonso-Nieves, M. R. Ramírez-Flores, G. C. Cintora-Mart�
 ABSTRACT Defining the genetic basis of local adaptation is fundamental to evolutionary biology and crop improvement. Theory predicts that when selective pressures track differences in the environment, a cline will be established. Such clines might be exploited to uncover adaptive variation by association of alleles with environmental stressors. However, monotonic phenotypic change over a cline is not necessarily mirrored by adaptive genetic variants. Furthermore, population structure can complicate the interpretation of genotype-environment association. To test the assumptions of genotype-environment association in a crop species, we developed a multi-parent advanced generation inter-cross (MAGIC) population using eight Mexican native maize varieties sourced from distinct agroecological zones. We mapped two clinal traits (tassel branching and flowering time) differing in genetic architecture. Variation in tassel branch number was dominated by a single QTL with allele effects that aligned well with a negative elevational cline. In contrast, we mapped 11 flowering time QTL with allele effects that were not consistently correlated with any one source environmental factor and distinct loci donated by highland and lowland early maturing varieties. Our observations support the theoretical result that genotype-environment association will be strongest under simple genetic architecture, although identification of adaptive alleles may still be confounded by population structure. Plain Language: Nine thousand years of careful selection and cultivation by indigenous farmers has generated a rich diversity of native Mexican maize (corn) varieties, grown from sea level to high mountains, and from jungle to semidesert. By crossing native varieties adapted to different locations, we can uncover important genetic variants conferring tolerance to environmental stressors.
 </p></details><p></p>
 <details>
-<summary> [The incomplete dominance of gene expression controlled by Trans-eQTL hotspots contributes to heterosis in maize](https://doi.org/10.1038/s41467-026-72804-y) [[preprint](https://doi.org/10.1101/2025.11.03.686376)]  
+<summary> [The incomplete dominance of gene expression controlled by Trans-eQTL hotspots contributes to heterosis in maize](https://doi.org/10.1038/s41467-026-72804-y) [[preprint](https://doi.org/10.1101/2025.11.03.686376)] [[github](https://github.com/GenXu1/Maize_Expression_Dominance)] [[github](https://github.com/yunhuiqistat/TwoStageLRT)]  
 G. Xu, X. Yang, M. Zhang, C. Kang, ...[3 authors]..., P. Liu, **J. Ross-Ibarra**, J. Yang, H. Liu
 </summary>
 <p style="margin-left: 30px">
@@ -86,7 +86,7 @@ Abstract unavailable.
 Abstract unavailable.
 </p></details><p></p>
 <details>
-<summary> [Heritability and QTL mapping of aerial roots and other yield component traits with implications for N2 fixation in Zea mays](https://doi.org/10.1101/2025.09.10.675198) [[preprint](https://doi.org/10.1101/2025.09.10.675198)]  
+<summary> [Heritability and QTL mapping of aerial roots and other yield component traits with implications for N2 fixation in Zea mays](https://doi.org/10.1101/2025.09.10.675198) [[preprint](https://doi.org/10.1101/2025.09.10.675198)] [[github](https://github.com/daodonnell12/qtl-aerial-roots-yield-traits-zea-mays)]  
 D. A. O’Donnell, **J. Yang**, P. Zamora, **A. Lorant**, C. Miao, A. Van Deynze, A. Bennett, **J. Ross-Ibarra<sup>&dagger;</sup>**
 </summary>
 <p style="margin-left: 30px">
@@ -96,7 +96,7 @@ ABSTRACT Zea mays L. spp. mays (hereafter maize) populations from an indigenous 
 ### 2025
 
 <details>
-<summary> [Genetic variation at transcription factor binding sites largely explains phenotypic heritability in maize](https://doi.org/10.1038/s41588-025-02246-7) [[preprint](https://doi.org/10.1101/2023.08.08.551183)]  
+<summary> [Genetic variation at transcription factor binding sites largely explains phenotypic heritability in maize](https://doi.org/10.1038/s41588-025-02246-7) [[preprint](https://doi.org/10.1101/2023.08.08.551183)] [[github](https://github.com/jengelhorn/AS-MOA)] [[github](https://github.com/jengelhorn/AS-RNAseq)] [[github](https://github.com/Snodgras/MOA_Analysis)] [[github](https://github.com/corn2code/bQTL)] [[github](https://github.com/Ako31415/FIND-CIS-analysis)]  
 J. Engelhorn, **S. J. Snodgrass**, A. Kok, A. S. Seetharam, ...[17 authors]..., B. Stich, W. B. Frommer, **J. Ross-Ibarra**, T. Hartwig
 </summary>
 <p style="margin-left: 30px">
@@ -110,14 +110,14 @@ Abstract Comprehensive maps of functional variation at transcription factor (TF)
 Adaptation to novel environments requires genetic variation, but whether adaptation typically acts upon preexisting genetic variation or must wait for new mutations remains a fundamental question in evolutionary biology. Selection during domestication has been long used as a model to understand evolutionary processes, providing information not only on the phenotypes selected but also, in many cases, an understanding of the causal loci. For each of the causal loci that have been identified in maize, the selected allele can be found segregating in natural populations, consistent with their origin as standing genetic variation. The sole exception to this pattern is the well-characterized domestication locus tga1 ( teosinte glume architecture1 ), which has long been thought to be an example of selection on a de novo mutation. Here, we use a large dataset of maize and teosinte genomes to reconstruct the origin and evolutionary history of tga1 . We first estimated the age of tga1-maize using a genealogy-based method, finding that the allele arose approximately 42,000 to 49,000 y ago, predating the beginning of maize domestication. We also identify tga1-maize in teosinte populations, indicating that the allele can survive in the wild. Finally, we compare observed patterns of haplotype structure and mutational age distributions near tga1 with simulations, finding that patterns near tga1 in maize better resemble those generated under simulated selective sweeps on standing variation. These multiple lines of evidence suggest that maize domestication likely drew upon standing genetic variation at tga1 and cement the importance of standing variation in driving adaptation during domestication.
 </p></details><p></p>
 <details>
-<summary> [Environmental data provide marginal benefit for predicting climate adaptation](https://doi.org/10.1371/journal.pgen.1011714)  
+<summary> [Environmental data provide marginal benefit for predicting climate adaptation](https://doi.org/10.1371/journal.pgen.1011714) [[github](https://github.com/liforrest6/SeeD)]  
 **F. Li<sup>&dagger;</sup>**, **D. J. Gates**, E. S. Buckler, M. B. Hufford, ...[7 authors]..., M. C. Willcox, S. J. Hearne, **J. Ross-Ibarra<sup>&dagger;</sup>**, D. E. Runcie<sup>&dagger;</sup>
 </summary>
 <p style="margin-left: 30px">
 Climate change poses a major challenge for both natural and cultivated species. Genomic tools are increasingly used in both conservation and breeding to identify adaptive loci that can be used to guide management in future climates. Here, we study the utility of climate and genomic data for identifying promising alleles using common gardens of a large, geographically diverse sample of traditional maize varieties to evaluate multiple approaches. First, we used genotype data to predict environmental characteristics of germplasm collections to identify varieties that may be pre-adapted to target environments. Second, we used environmental GWAS (envGWAS) to identify loci associated with historical divergence along climatic gradients. Finally, we compared the value of environmental data and envGWAS-prioritized loci to genomic data for prioritizing traditional varieties. We find that maize yield traits are best predicted by genome-wide relatedness and population structure, and that incorporating envGWAS-identified variants or environment-of-origin data provide little additional predictive information. While our results suggest that environmental data provide limited benefit in predicting fitness-related phenotypes, environmental GWAS is nonetheless a potentially powerful approach to identify individual novel loci associated with adaptation, especially when coupled with high density genotyping.
 </p></details><p></p>
 <details>
-<summary> [The population genetics of convergent adaptation in maize and teosinte is not locally restricted](https://doi.org/10.7554/eLife.92405) [[preprint](https://doi.org/10.1101/2021.09.09.459637)]  
+<summary> [The population genetics of convergent adaptation in maize and teosinte is not locally restricted](https://doi.org/10.7554/eLife.92405) [[preprint](https://doi.org/10.1101/2021.09.09.459637)] [[github](https://github.com/silastittes/parv_local)] [[github](https://github.com/silastittes/cds_fold)] [[github](https://github.com/silastittes/sweep_regions)] [[github](https://github.com/silastittes/ms_sub)]  
 **S. Tittes<sup>&dagger;</sup>**, **A. Lorant**, **S. P. McGinty**, J. B. Holland, J. de Jesus Sánchez-González, A. Seetharam, M. Tenaillon, **J. Ross-Ibarra<sup>&dagger;</sup>**
 </summary>
 <p style="margin-left: 30px">
@@ -134,7 +134,7 @@ Abstract Three cross-incompatibility loci each control a distinct reproductive b
 ### 2024
 
 <details>
-<summary> [Teosinte Pollen Drive guides maize diversification and domestication by RNAi](https://doi.org/10.1038/s41586-024-07788-0) [[preprint](https://doi.org/10.1101/2023.07.12.548689)]  
+<summary> [Teosinte Pollen Drive guides maize diversification and domestication by RNAi](https://doi.org/10.1038/s41586-024-07788-0) [[preprint](https://doi.org/10.1101/2023.07.12.548689)] [[github](https://github.com/martienssenlab/TPD-manuscript)]  
 B. Berube, E. Ernst, J. Cahn, B. Roche, ...[4 authors]..., A. Siepel, **J. Ross-Ibarra**, J. Kermicle, R. A. Martienssen
 </summary>
 <p style="margin-left: 30px">
@@ -158,14 +158,14 @@ Abstract Efforts to capture and analyze maize nucleotide diversity have ranged w
 ### 2023
 
 <details>
-<summary> [Two teosintes made modern maize](https://doi.org/10.1126/science.adg8940) [[preprint](https://doi.org/10.1101/2023.01.31.526540)]  
+<summary> [Two teosintes made modern maize](https://doi.org/10.1126/science.adg8940) [[preprint](https://doi.org/10.1101/2023.01.31.526540)] [[github](https://github.com/rossibarra/maize_origins)]  
 **N. Yang<sup>&ast;</sup><sup>&dagger;</sup>**, Y. Wang<sup>&ast;</sup>, X. Liu<sup>&ast;</sup>, M. Jin, ...[22 authors including **S. Mambakkam**, **M. Menon**, **S. Snodgrass**]..., M. C. Stitzer, D. Runcie, J. Yan<sup>&dagger;</sup>, **J. Ross-Ibarra<sup>&dagger;</sup>**
 </summary>
 <p style="margin-left: 30px">
 The origins of maize were the topic of vigorous debate for nearly a century, but neither the current genetic model nor earlier archaeological models account for the totality of available data, and recent work has highlighted the potential contribution of a wild relative, Zea mays ssp. mexicana . Our population genetic analysis reveals that the origin of modern maize can be traced to an admixture between ancient maize and Zea mays ssp. mexicana in the highlands of Mexico some 4000 years after domestication began. We show that variation in admixture is a key component of maize diversity, both at individual loci and for additive genetic variation underlying agronomic traits. Our results clarify the origin of modern maize and raise new questions about the anthropogenic mechanisms underlying dispersal throughout the Americas.
 </p></details><p></p>
 <details>
-<summary> [A happy accident: a novel turfgrass reference genome](https://doi.org/10.1093/g3journal/jkad073) [[preprint](https://doi.org/10.1101/2022.03.08.483531)]  
+<summary> [A happy accident: a novel turfgrass reference genome](https://doi.org/10.1093/g3journal/jkad073) [[preprint](https://doi.org/10.1101/2022.03.08.483531)] [[github](https://github.com/phillipsar2/poa_genome)]  
 **A. R. Phillips<sup>&dagger;</sup>**, A. S. Seetharam, P. S. Albert, T. AuBuchon-Elder, ...[5 authors]..., M. C. Romay, R. J. Soreng, E. A. Kellogg, **J. Ross-Ibarra<sup>&dagger;</sup>**
 </summary>
 <p style="margin-left: 30px">
@@ -203,21 +203,21 @@ Abstract Future breeding is likely to involve the detection and removal of delet
 Abstract Genotype-by-environment interactions are a significant challenge for crop breeding as well as being important for understanding the genetic basis of environmental adaptation. In this study, we analyzed genotype-by-environment interactions in a maize multiparent advanced generation intercross population grown across 5 environments. We found that genotype-by-environment interactions contributed as much as genotypic effects to the variation in some agronomically important traits. To understand how genetic correlations between traits change across environments, we estimated the genetic variance–covariance matrix in each environment. Changes in genetic covariances between traits across environments were common, even among traits that show low genotype-by-environment variance. We also performed a genome-wide association study to identify markers associated with genotype-by-environment interactions but found only a small number of significantly associated markers, possibly due to the highly polygenic nature of genotype-by-environment interactions in this population.
 </p></details><p></p>
 <details>
-<summary> [Genome sequencing reveals evidence of adaptive variation in the genus Zea](https://doi.org/10.1038/s41588-022-01184-y) [[preprint](https://doi.org/10.1101/2022.06.03.494450)]  
+<summary> [Genome sequencing reveals evidence of adaptive variation in the genus Zea](https://doi.org/10.1038/s41588-022-01184-y) [[preprint](https://doi.org/10.1101/2022.06.03.494450)] [[github](https://github.com/conniecl/Zea_genus)]  
 L. Chen, J. Luo, M. Jin, N. Yang<sup>&dagger;</sup>, ...[27 authors]..., A. R. Fernie, M. L. Warburton, **J. Ross-Ibarra<sup>&dagger;</sup>**, J. Yan<sup>&dagger;</sup>
 </summary>
 <p style="margin-left: 30px">
 Abstract unavailable.
 </p></details><p></p>
 <details>
-<summary> [Allele-specific Expression Reveals Multiple Paths to Highland Adaptation in Maize](https://doi.org/10.1093/molbev/msac239) [[preprint](https://doi.org/10.1101/2022.07.15.500250)]  
+<summary> [Allele-specific Expression Reveals Multiple Paths to Highland Adaptation in Maize](https://doi.org/10.1093/molbev/msac239) [[preprint](https://doi.org/10.1101/2022.07.15.500250)] [[github](https://github.com/hh622/Maize_Highland_Adaptation_allele_specific_expression)]  
 H. Hu, T. Crow, S. Nojoomi, A. J. Schulz, ...[3 authors]..., R. Sawers, R. Rellán-Álvarez, **J. Ross-Ibarra**, D. E. Runcie
 </summary>
 <p style="margin-left: 30px">
 Abstract Maize is a staple food of smallholder farmers living in highland regions up to 4,000 m above sea level worldwide. Mexican and South American highlands are two major highland maize growing regions, and population genetic data suggest the maize's adaptation to these regions occurred largely independently, providing a case study for convergent evolution. To better understand the mechanistic basis of highland adaptation, we crossed maize landraces from 108 highland and lowland sites of Mexico and South America with the inbred line B73 to produce F1 hybrids and grew them in both highland and lowland sites in Mexico. We identified thousands of genes with divergent expression between highland and lowland populations. Hundreds of these genes show patterns of convergent evolution between Mexico and South America. To dissect the genetic architecture of the divergent gene expression, we developed a novel allele–specific expression analysis pipeline to detect genes with divergent functional cis-regulatory variation between highland and lowland populations. We identified hundreds of genes with divergent cis-regulation between highland and lowland landrace alleles, with 20 in common between regions, further suggesting convergence in the genes underlying highland adaptation. Further analyses suggest multiple mechanisms contribute to this convergence in gene regulation. Although the vast majority of evolutionary changes associated with highland adaptation were region specific, our findings highlight an important role for convergence at the gene expression and gene regulation levels as well.
 </p></details><p></p>
 <details>
-<summary> [Controlling for Variable Transposition Rate with an Age-Adjusted Site Frequency Spectrum](https://doi.org/10.1093/gbe/evac016) [[preprint](https://doi.org/10.1101/2021.08.16.456262)]  
+<summary> [Controlling for Variable Transposition Rate with an Age-Adjusted Site Frequency Spectrum](https://doi.org/10.1093/gbe/evac016) [[preprint](https://doi.org/10.1101/2021.08.16.456262)] [[github](https://github.com/Roberthorv/age-adjusted_site_frequency_spectrum)]  
 **R. Horvath<sup>&dagger;</sup>**, **M. Menon**, M. Stitzer, **J. Ross-Ibarra<sup>&dagger;</sup>**
 </summary>
 <p style="margin-left: 30px">
@@ -231,35 +231,35 @@ S. Perez-Limón, M. Li, G. C. Cintora-Martinez, M. R. Aguilar-Rangel, ...[12 aut
 Abstract Generations of farmer selection in the central Mexican highlands have produced unique maize varieties adapted to the challenges of the local environment. In addition to possessing great agronomic and cultural value, Mexican highland maize represents a good system for the study of local adaptation and acquisition of adaptive phenotypes under cultivation. In this study, we characterize a recombinant inbred line population derived from the B73 reference line and the Mexican highland maize variety Palomero Toluqueño. B73 and Palomero Toluqueño showed classic rank-changing differences in performance between lowland and highland field sites, indicative of local adaptation. Quantitative trait mapping identified genomic regions linked to effects on yield components that were conditionally expressed depending on the environment. For the principal genomic regions associated with ear weight and total kernel number, the Palomero Toluqueño allele conferred an advantage specifically in the highland site, consistent with local adaptation. We identified Palomero Toluqueño alleles associated with expression of characteristic highland traits, including reduced tassel branching, increased sheath pigmentation and the presence of sheath macrohairs. The oligogenic architecture of these three morphological traits supports their role in adaptation, suggesting they have arisen from consistent directional selection acting at distinct points across the genome. We discuss these results in the context of the origin of phenotypic novelty during selection, commenting on the role of de novo mutation and the acquisition of adaptive variation by gene flow from endemic wild relatives.
 </p></details><p></p>
 <details>
-<summary> [Modeling allelic diversity of multiparent mapping populations affects detection of quantitative trait loci](https://doi.org/10.1093/g3journal/jkac011) [[preprint](https://doi.org/10.1101/2021.07.14.452335)]  
+<summary> [Modeling allelic diversity of multiparent mapping populations affects detection of quantitative trait loci](https://doi.org/10.1093/g3journal/jkac011) [[preprint](https://doi.org/10.1101/2021.07.14.452335)] [[github](https://github.com/sarahodell/magicsim)]  
 **S. G. Odell<sup>&dagger;</sup>**, **A. I. Hudson**, S. Praud, P. Dubreuil, M. H. Tixier, **J. Ross-Ibarra**, D. E. Runcie
 </summary>
 <p style="margin-left: 30px">
 Abstract The search for quantitative trait loci that explain complex traits such as yield and drought tolerance has been ongoing in all crops. Methods such as biparental quantitative trait loci mapping and genome-wide association studies each have their own advantages and limitations. Multiparent advanced generation intercross populations contain more recombination events and genetic diversity than biparental mapping populations and are better able to estimate effect sizes of rare alleles than association mapping populations. Here, we discuss the results of using a multiparent advanced generation intercross population of doubled haploid maize lines created from 16 diverse founders to perform quantitative trait loci mapping. We compare 3 models that assume bi-allelic, founder, and ancestral haplotype allelic states for quantitative trait loci. The 3 methods have differing power to detect quantitative trait loci for a variety of agronomic traits. Although the founder approach finds the most quantitative trait loci, all methods are able to find unique quantitative trait loci, suggesting that each model has advantages for traits with different genetic architectures. A closer look at a well-characterized flowering time quantitative trait loci, qDTA8, which contains vgt1, highlights the strengths and weaknesses of each method and suggests a potential epistatic interaction. Overall, our results reinforce the importance of considering different approaches to analyzing genotypic datasets, and shows the limitations of binary SNP data for identifying multiallelic quantitative trait loci.
 </p></details><p></p>
 <details>
-<summary> [An adaptive teosinte mexicana introgression modulates phosphatidylcholine levels and is associated with maize flowering time](https://doi.org/10.1073/pnas.2100036119) [[preprint](https://doi.org/10.1101/2021.01.25.426574)]  
+<summary> [An adaptive teosinte mexicana introgression modulates phosphatidylcholine levels and is associated with maize flowering time](https://doi.org/10.1073/pnas.2100036119) [[preprint](https://doi.org/10.1101/2021.01.25.426574)] [[github](https://github.com/sawers-rellan-labs/High-PC1-paper)]  
 A. C. Barnes, F. Rodríguez-Zapata, K. A. Juárez-Núñez, D. J. Gates, ...[22 authors]..., **J. Ross-Ibarra**, M. B. Hufford, R. J. H. Sawers, R. Rellán-Álvarez
 </summary>
 <p style="margin-left: 30px">
 Native Americans domesticated maize ( Zea mays ssp. mays ) from lowland teosinte parviglumis ( Zea mays ssp. parviglumis) in the warm Mexican southwest and brought it to the highlands of Mexico and South America where it was exposed to lower temperatures that imposed strong selection on flowering time. Phospholipids are important metabolites in plant responses to low-temperature and phosphorus availability and have been suggested to influence flowering time. Here, we combined linkage mapping with genome scans to identify High PhosphatidylCholine 1 ( HPC1 ), a gene that encodes a phospholipase A1 enzyme, as a major driver of phospholipid variation in highland maize. Common garden experiments demonstrated strong genotype-by-environment interactions associated with variation at HPC1, with the highland HPC1 allele leading to higher fitness in highlands, possibly by hastening flowering. The highland maize HPC1 variant resulted in impaired function of the encoded protein due to a polymorphism in a highly conserved sequence. A meta-analysis across HPC1 orthologs indicated a strong association between the identity of the amino acid at this position and optimal growth in prokaryotes. Mutagenesis of HPC1 via genome editing validated its role in regulating phospholipid metabolism. Finally, we showed that the highland HPC1 allele entered cultivated maize by introgression from the wild highland teosinte Zea mays ssp. mexicana and has been maintained in maize breeding lines from the Northern United States, Canada, and Europe. Thus, HPC1 introgressed from teosinte mexicana underlies a large metabolic QTL that modulates phosphatidylcholine levels and has an adaptive effect at least in part via induction of early flowering time.
 </p></details><p></p>
 <details>
-<summary> [Genomic insights into historical improvement of heterotic groups during modern hybrid maize breeding](https://doi.org/10.1038/s41477-022-01190-2)  
+<summary> [Genomic insights into historical improvement of heterotic groups during modern hybrid maize breeding](https://doi.org/10.1038/s41477-022-01190-2) [[github](https://github.com/jasongit0311/maize_for_Li)]  
 C. Li, H. Guan, X. Jing, Y. Li<sup>&dagger;</sup>, ...[18 authors]..., **J. Ross-Ibarra<sup>&dagger;</sup>**, Y. Li<sup>&dagger;</sup>, T. Wang<sup>&dagger;</sup>, H. Wang<sup>&dagger;</sup>
 </summary>
 <p style="margin-left: 30px">
 Abstract unavailable.
 </p></details><p></p>
 <details>
-<summary> [Conflict over fertilization underlies the transient evolution of reinforcement](https://doi.org/10.1371/journal.pbio.3001814) [[preprint](https://doi.org/10.1101/2020.11.10.377481)]  
+<summary> [Conflict over fertilization underlies the transient evolution of reinforcement](https://doi.org/10.1371/journal.pbio.3001814) [[preprint](https://doi.org/10.1101/2020.11.10.377481)] [[github](https://github.com/carushworth/gameto-theory)]  
 **C. A. Rushworth**, A. M. Wardlaw, **J. Ross-Ibarra**, Y. Brandvain
 </summary>
 <p style="margin-left: 30px">
 When two species meet in secondary contact, the production of low fitness hybrids may be prevented by the adaptive evolution of increased prezygotic isolation, a process known as reinforcement. Theoretical challenges to the evolution of reinforcement are generally cast as a coordination problem, i.e., “how can statistical associations between traits and preferences be maintained in the face of recombination?” However, the evolution of reinforcement also poses a potential conflict between mates. For example, the opportunity costs to hybridization may differ between the sexes or species. This is particularly likely for reinforcement based on postmating prezygotic (PMPZ) incompatibilities, as the ability to fertilize both conspecific and heterospecific eggs is beneficial to male gametes, but heterospecific mating may incur a cost for female gametes. We develop a population genetic model of interspecific conflict over reinforcement inspired by “gametophytic factors”, which act as PMPZ barriers among Zea mays subspecies. We demonstrate that this conflict results in the transient evolution of reinforcement—after females adaptively evolve to reject gametes lacking a signal common in conspecific gametes, this gamete signal adaptively introgresses into the other population. Ultimately, the male gamete signal fixes in both species, and isolation returns to pre-reinforcement levels. We interpret geographic patterns of isolation among Z . mays subspecies considering these findings and suggest when and how this conflict can be resolved. Our results suggest that sexual conflict over fertilization may pose an understudied obstacle to the evolution of reinforcement.
 </p></details><p></p>
 <details>
-<summary> [The genomic signature of wild-to-crop introgression during the domestication of scarlet runner bean ( Phaseolus coccineus L.)](https://doi.org/10.1002/evl3.285) [[preprint](https://doi.org/10.1101/2021.02.03.429668)]  
+<summary> [The genomic signature of wild-to-crop introgression during the domestication of scarlet runner bean ( Phaseolus coccineus L.)](https://doi.org/10.1002/evl3.285) [[preprint](https://doi.org/10.1101/2021.02.03.429668)] [[github](https://github.com/AzaleaGuerra/Wild-to-crop_introgression_Pcocci)]  
 A. Guerra-García, I. C. Rojas-Barrera, **J. Ross-Ibarra**, R. Papa, D. Piñero
 </summary>
 <p style="margin-left: 30px">
@@ -269,28 +269,28 @@ Abstract The scarlet runner bean (Phaseolus coccineus) is one of the five domest
 ### 2021
 
 <details>
-<summary> [De novo assembly, annotation, and comparative analysis of 26 diverse maize genomes](https://doi.org/10.1126/science.abg5289) [[preprint](https://doi.org/10.1101/2021.01.14.426684)]  
+<summary> [De novo assembly, annotation, and comparative analysis of 26 diverse maize genomes](https://doi.org/10.1126/science.abg5289) [[preprint](https://doi.org/10.1101/2021.01.14.426684)] [[github](https://github.com/HuffordLab/NAM-genomes)]  
 M. B. Hufford, A. S. Seetharam, M. R. Woodhouse, K. M. Chougule, ...[38 authors including **S. Tittes**, **A. I. Hudson**, **J. Ross-Ibarra**]..., J. I. Gent, C. N. Hirsch, D. Ware, R. K. Dawe
 </summary>
 <p style="margin-left: 30px">
 An a-maize-ing set of genomes Maize is an important crop cultivated worldwide. As maize spread across the world, selection for local environments resulted in variation, but the impact on differences between the genome has not been quantified. By producing high-quality genomic sequences of the 26 lines used in the maize nested association mapping panel, Hufford et al . map important traits and demonstrate the diversity of maize. Examining RNA and methylation of genes across accessions, the authors identified a core set of maize genes. Beyond this core set, comparative analysis across lines identified high levels of variation in the total set of genes, the maize pan-genome. The value of this resource was further exemplified by mapping quantitative traits of interest, including those related to pathogen resistance. —LMZ
 </p></details><p></p>
 <details>
-<summary> [The genomic ecosystem of transposable elements in maize](https://doi.org/10.1371/journal.pgen.1009768) [[preprint](https://doi.org/10.1101/559922)]  
+<summary> [The genomic ecosystem of transposable elements in maize](https://doi.org/10.1371/journal.pgen.1009768) [[preprint](https://doi.org/10.1101/559922)] [[github](https://github.com/mcstitzer/maize_genomic_ecosystem)]  
 **M. C. Stitzer<sup>&dagger;</sup>**, S. N. Anderson, N. M. Springer, **J. Ross-Ibarra**
 </summary>
 <p style="margin-left: 30px">
 Transposable elements (TEs) constitute the majority of flowering plant DNA, reflecting their tremendous success in subverting, avoiding, and surviving the defenses of their host genomes to ensure their selfish replication. More than 85% of the sequence of the maize genome can be ascribed to past transposition, providing a major contribution to the structure of the genome. Evidence from individual loci has informed our understanding of how transposition has shaped the genome, and a number of individual TE insertions have been causally linked to dramatic phenotypic changes. Genome-wide analyses in maize and other taxa have frequently represented TEs as a relatively homogeneous class of fragmentary relics of past transposition, obscuring their evolutionary history and interaction with their host genome. Using an updated annotation of structurally intact TEs in the maize reference genome, we investigate the family-level dynamics of TEs in maize. Integrating a variety of data, from descriptors of individual TEs like coding capacity, expression, and methylation, as well as similar features of the sequence they inserted into, we model the relationship between attributes of the genomic environment and the survival of TE copies and families. In contrast to the wholesale relegation of all TEs to a single category of junk DNA, these differences reveal a diversity of survival strategies of TE families. Together these generate a rich ecology of the genome, with each TE family representing the evolution of a distinct ecological niche. We conclude that while the impact of transposition is highly family- and context-dependent, a family-level understanding of the ecology of TEs in the genome can refine our ability to predict the role of TEs in generating genetic and phenotypic diversity.
 </p></details><p></p>
 <details>
-<summary> [Comparative evolutionary genetics of deleterious load in sorghum and maize](https://doi.org/10.1038/s41477-020-00834-5) [[preprint](https://doi.org/10.1101/777623)]  
+<summary> [Comparative evolutionary genetics of deleterious load in sorghum and maize](https://doi.org/10.1038/s41477-020-00834-5) [[preprint](https://doi.org/10.1101/777623)] [[github](https://github.com/GoreLab/Sorghum-HapMap)]  
 R. Lozano, E. Gazave, J. P. R. dos Santos, **M. G. Stetter**, ...[7 authors]..., M. Taylor Perkins, E. S. Buckler, **J. Ross-Ibarra<sup>&dagger;</sup>**, M. A. Gore<sup>&dagger;</sup>
 </summary>
 <p style="margin-left: 30px">
 Abstract unavailable.
 </p></details><p></p>
 <details>
-<summary> [Selective sorting of ancestral introgression in maize and teosinte along an elevational cline](https://doi.org/10.1371/journal.pgen.1009810) [[preprint](https://doi.org/10.1101/2021.03.05.434040)]  
+<summary> [Selective sorting of ancestral introgression in maize and teosinte along an elevational cline](https://doi.org/10.1371/journal.pgen.1009810) [[preprint](https://doi.org/10.1101/2021.03.05.434040)] [[github](https://github.com/ecalfee/hilo)]  
 E. Calfee<sup>&dagger;</sup>, **D. Gates**, **A. Lorant**, **M. T. Perkins**, G. Coop<sup>&dagger;</sup>, **J. Ross-Ibarra<sup>&dagger;</sup>**
 </summary>
 <p style="margin-left: 30px">
@@ -311,7 +311,7 @@ A. Muyle, **J. Ross-Ibarra**, D. K. Seymour, B. S. Gaut
 Abstract In plants, mammals and insects, some genes are methylated in the CG dinucleotide context, a phenomenon called gene body methylation (gbM). It has been controversial whether this phenomenon has any functional role. Here, we took advantage of the availability of 876 leaf methylomes in Arabidopsis thaliana to characterize the population frequency of methylation at the gene level and to estimate the site-frequency spectrum of allelic states. Using a population genetics model specifically designed for epigenetic data, we found that genes with ancestral gbM are under significant selection to remain methylated. Conversely, ancestrally unmethylated genes were under selection to remain unmethylated. Repeating the analyses at the level of individual cytosines confirmed these results. Estimated selection coefficients were small, on the order of 4 Nes = 1.4, which is similar to the magnitude of selection acting on codon usage. We also estimated that A. thaliana is losing gbM threefold more rapidly than gaining it, which could be due to a recent reduction in the efficacy of selection after a switch to selfing. Finally, we investigated the potential function of gbM through its link with gene expression. Across genes with polymorphic methylation states, the expression of gene body methylated alleles was consistently and significantly higher than unmethylated alleles. Although it is difficult to disentangle genetic from epigenetic effects, our work suggests that gbM has a small but measurable effect on fitness, perhaps due to its association to a phenotype-like gene expression.
 </p></details><p></p>
 <details>
-<summary> [Conserved noncoding sequences provide insights into regulatory sequence and loss of gene expression in maize](https://doi.org/10.1101/gr.266528.120)  
+<summary> [Conserved noncoding sequences provide insights into regulatory sequence and loss of gene expression in maize](https://doi.org/10.1101/gr.266528.120) [[github](https://github.com/baoxingsong/dCNS)]  
 B. Song, E. S. Buckler, H. Wang, Y. Wu, ...[4 authors]..., P. J. Bradbury, **J. Ross-Ibarra**, M. B. Hufford, M. C. Romay
 </summary>
 <p style="margin-left: 30px">
@@ -356,7 +356,7 @@ R. Torres<sup>&ast;</sup>, M. G. Stetter<sup>&ast;</sup>, R. D. Hernandez<sup>&d
 Abstract Neutral genetic diversity across the genome is determined by the complex interplay of mutation, demographic history, and natural selection. While the direct action of natural selection is limited to functional loci across the genome, its impact can have effects on nearby neutral loci due to genetic linkage. These effects of selection at linked sites, referred to as genetic hitchhiking and background selection (BGS), are pervasive across natural populations. However, only recently has there been a focus on the joint consequences of demography and selection at linked sites, and some empirical studies have come to apparently contradictory conclusions as to their combined effects. To understand the relationship between demography and selection at linked sites, we conducted an extensive forward simulation study of BGS under a range of demographic models. We found that the relative levels of diversity in BGS and neutral regions vary over time and that the initial dynamics after a population size change are often in the opposite direction of the long-term expected trajectory. Our detailed observations of the temporal dynamics of neutral diversity in the context of selection at linked sites in nonequilibrium populations provide new intuition about why patterns of diversity under BGS vary through time in natural populations and help reconcile previously contradictory observations. Most notably, our results highlight that classical models of BGS are poorly suited for predicting diversity in nonequilibrium populations.
 </p></details><p></p>
 <details>
-<summary> [Evolutionary and functional genomics of DNA methylation in maize domestication and improvement](https://doi.org/10.1038/s41467-020-19333-4) [[preprint](https://doi.org/10.1101/2020.03.13.991117)]  
+<summary> [Evolutionary and functional genomics of DNA methylation in maize domestication and improvement](https://doi.org/10.1038/s41467-020-19333-4) [[preprint](https://doi.org/10.1101/2020.03.13.991117)] [[github](https://github.com/jyanglab/msfs_teo)] [[github](https://github.com/rossibarra/MCMCBC)]  
 G. Xu, J. Lyu, Q. Li, H. Liu, D. Wang, M. Zhang, N. M. Springer, **J. Ross-Ibarra**, J. Yang
 </summary>
 <p style="margin-left: 30px">
@@ -370,7 +370,7 @@ Q. Chen, L. F. Samayoa, C. J. Yang, P. J. Bradbury, ...[5 authors including **A.
 Abstract unavailable.
 </p></details><p></p>
 <details>
-<summary> [Selective Loss of Diversity in Doubled-Haploid Lines from European Maize Landraces](https://doi.org/10.1534/g3.120.401196) [[preprint](https://doi.org/10.1101/817791)]  
+<summary> [Selective Loss of Diversity in Doubled-Haploid Lines from European Maize Landraces](https://doi.org/10.1534/g3.120.401196) [[preprint](https://doi.org/10.1101/817791)] [[github](https://github.com/LZeitler/eurodh-scripts)]  
 **L. Zeitler**, **J. Ross-Ibarra<sup>&dagger;</sup>**, **M. G. Stetter<sup>&dagger;</sup>**
 </summary>
 <p style="margin-left: 30px">
@@ -387,21 +387,21 @@ Abstract Maize landraces are well adapted to their local environments and presen
 Abstract Threats to crop production due to climate change are one of the greatest challenges facing plant breeders today. While considerable adaptive variation exists in traditional landraces, natural populations of crop wild relatives, and ex situ germplasm collections, separating adaptive alleles from linked deleterious variants that impact agronomic traits is challenging and has limited the utility of these diverse germplasm resources. Modern genome editing techniques such as CRISPR offer a potential solution by targeting specific alleles for transfer to new backgrounds, but such methods require a higher degree of precision than traditional mapping approaches can achieve. Here we present a high-resolution genome-wide association analysis to identify loci exhibiting adaptive patterns in a large panel of more than 4500 traditional maize landraces representing the breadth of genetic diversity of maize in Mexico. We evaluate associations between genotype and plant performance in 13 common gardens across a range of environments, identifying hundreds of candidate genes underlying genotype by environment interaction. We further identify genetic associations with environment across Mexico and show that such loci are associated with variation in yield and flowering time in our field trials and predict performance in independent drought trials. Our results indicate that the variation necessary to adapt crops to changing climate exists in traditional landraces that have been subject to ongoing environmental adaptation and can be identified by both phenotypic and environmental association.
 </p></details><p></p>
 <details>
-<summary> [Detecting Adaptive Differentiation in Structured Populations with Genomic Data and Common Gardens](https://doi.org/10.1534/genetics.118.301786) [[preprint](https://doi.org/10.1101/368506)]  
+<summary> [Detecting Adaptive Differentiation in Structured Populations with Genomic Data and Common Gardens](https://doi.org/10.1534/genetics.118.301786) [[preprint](https://doi.org/10.1101/368506)] [[github](https://github.com/emjosephs/qpc-maize)]  
 **E. B. Josephs<sup>&dagger;</sup>**, J. J. Berg, **J. Ross-Ibarra**, G. Coop
 </summary>
 <p style="margin-left: 30px">
 Abstract Adaptation in quantitative traits often occurs through subtle shifts in allele frequencies at many loci—a process called polygenic adaptation. While a number of methods have been developed to detect polygenic adaptation in human populations, we lack clear strategies for doing so in many other systems. In particular, there is an opportunity to develop new methods that leverage datasets with genomic data and common garden trait measurements to systematically detect the quantitative traits important for adaptation. Here, we develop methods that do just this, using principal components of the relatedness matrix to detect excess divergence consistent with polygenic adaptation, and using a conditional test to control for confounding effects due to population structure. We apply these methods to inbred maize lines from the United States Department of Agriculture germplasm pool and maize landraces from Europe. Ultimately, these methods can be applied to additional domesticated and wild species to give us a broader picture of the specific traits that contribute to adaptation and the overall importance of polygenic adaptation in shaping quantitative trait variation.
 </p></details><p></p>
 <details>
-<summary> [Transposable elements contribute to dynamic genome content in maize](https://doi.org/10.1111/tpj.14489) [[preprint](https://doi.org/10.1101/547398)]  
+<summary> [Transposable elements contribute to dynamic genome content in maize](https://doi.org/10.1111/tpj.14489) [[preprint](https://doi.org/10.1101/547398)] [[github](https://github.com/SNAnderson/maizeTE_variation)]  
 S. N. Anderson, M. C. Stitzer, A. B. Brohammer, P. Zhou, ...[2 authors]..., C. D. Hirsch, J. Ross‐Ibarra, C. N. Hirsch, N. M. Springer
 </summary>
 <p style="margin-left: 30px">
 Summary Transposable elements ( TE s) are ubiquitous components of eukaryotic genomes and can create variation in genome organization and content. Most maize genomes are composed of TE s. We developed an approach to define shared and variable TE insertions across genome assemblies and applied this method to four maize genomes (B73, W22, Mo17 and PH 207) with uniform structural annotations of TE s. Among these genomes we identified approximately 400 000 TE s that are polymorphic, encompassing 1.6 Gb of variable TE sequence. These polymorphic TE s include a combination of recent transposition events as well as deletions of older TE s. There are examples of polymorphic TE s within each of the superfamilies of TE s and they are found distributed across the genome, including in regions of recent shared ancestry among individuals. There are many examples of polymorphic TE s within or near maize genes. In addition, there are 2380 gene annotations in the B73 genome that are located within variable TE s, providing evidence for the role of TE s in contributing to the substantial differences in annotated gene content among these genotypes. TE s are highly variable in our survey of four temperate maize genomes, highlighting the major contribution of TE s in driving variation in genome organization and gene content. Open Research Badges This article has earned an Open Data Badge for making publicly available the digitally‐shareable data necessary to reproduce the reported results. The data is available at https://github.com/SNAnderson/maizeTE_variation ; https://mcstitzer.github.io/maize_TEs .
 </p></details><p></p>
 <details>
-<summary> [Dynamic Patterns of Transcript Abundance of Transposable Element Families in Maize](https://doi.org/10.1534/g3.119.400431) [[preprint](https://doi.org/10.1101/668558)]  
+<summary> [Dynamic Patterns of Transcript Abundance of Transposable Element Families in Maize](https://doi.org/10.1534/g3.119.400431) [[preprint](https://doi.org/10.1101/668558)] [[github](https://github.com/SNAnderson/maizeTEexpression)]  
 S. N. Anderson<sup>&ast;</sup>, **M. C. Stitzer<sup>&ast;</sup>**, P. Zhou, **J. Ross-Ibarra**, C. D. Hirsch, N. M. Springer
 </summary>
 <p style="margin-left: 30px">
@@ -422,7 +422,7 @@ W. Xue, S. N. Anderson, X. Wang, L. Yang, ...[8 authors including **P. Bilinski*
 Abstract Xue et al. describe a phenomenon in maize and its nearest wild relative, teosinte, by which backcross progeny of a specific teosinte and maize exhibit a sickly whole-plant phenotype involving changes in morphology, vigor, and viability... In the course of generating populations of maize with teosinte chromosomal introgressions, an unusual sickly plant phenotype was noted in individuals from crosses with two teosinte accessions collected near Valle de Bravo, Mexico. The plants of these Bravo teosinte accessions appear phenotypically normal themselves and the F1 plants appear similar to typical maize × teosinte F1s. However, upon backcrossing to maize, the BC1 and subsequent generations display a number of detrimental characteristics including shorter stature, reduced seed set, and abnormal floral structures. This phenomenon is observed in all BC individuals and there is no chromosomal segment linked to the sickly plant phenotype in advanced backcross generations. Once the sickly phenotype appears in a lineage, normal plants are never again recovered by continued backcrossing to the normal maize parent. Whole-genome shotgun sequencing reveals a small number of genomic sequences, some with homology to transposable elements, that have increased in copy number in the backcross populations. Transcriptome analysis of seedlings, which do not have striking phenotypic abnormalities, identified segments of 18 maize genes that exhibit increased expression in sickly plants. A de novo assembly of transcripts present in plants exhibiting the sickly phenotype identified a set of 59 upregulated novel transcripts. These transcripts include some examples with sequence similarity to transposable elements and other sequences present in the recurrent maize parent (W22) genome as well as novel sequences not present in the W22 genome. Genome-wide profiles of gene expression, DNA methylation, and small RNAs are similar between sickly plants and normal controls, although a few upregulated transcripts and transposable elements are associated with altered small RNA or methylation profiles. This study documents hybrid incompatibility and genome instability triggered by the backcrossing of Bravo teosinte with maize. We name this phenomenon “hybrid decay” and present ideas on the mechanism that may underlie it.
 </p></details><p></p>
 <details>
-<summary> [Characterization of introgression from the teosinte Zea mays ssp. mexicana to Mexican highland maize](https://doi.org/10.7717/peerj.6815)  
+<summary> [Characterization of introgression from the teosinte Zea mays ssp. mexicana to Mexican highland maize](https://doi.org/10.7717/peerj.6815) [[github](https://github.com/ericgonzalezs/Characterization_of_introgression_from_Zea_mays_ssp._mexicana_to_Mexican_highland_maize)]  
 E. Gonzalez-Segovia, S. Pérez-Limon, G. C. Cíntora-Martínez, A. Guerrero-Zavala, G. M. Janzen, M. B. Hufford, **J. Ross-Ibarra**, R. J. H. Sawers
 </summary>
 <p style="margin-left: 30px">
@@ -453,7 +453,7 @@ M. C. Stitzer, J. Ross‐Ibarra
 Contents Summary 395 I. Introduction 395 II. The genetic basis of maize domestication 396 III. The tempo of maize domestication 401 IV. Genetic interactions and selection during maize domestication 401 V. Gene networks of maize domestication alleles 404 VI. Implications of gene interactions on evolution and selection 404 VII. Conclusions 405 Acknowledgements 405 References 405 Summary Domestication is a tractable system for following evolutionary change. Under domestication, wild populations respond to shifting selective pressures, resulting in adaptation to the new ecological niche of cultivation. Owing to the important role of domesticated crops in human nutrition and agriculture, the ancestry and selection pressures transforming a wild plant into a domesticate have been extensively studied. In Zea mays , morphological, genetic and genomic studies have elucidated how a wild plant, the teosinte Z. mays subsp. parviglumis , was transformed into the domesticate Z. mays subsp. mays . Five major morphological differences distinguish these two subspecies, and careful genetic dissection has pinpointed the molecular changes responsible for several of these traits. But maize domestication was a consequence of more than just five genes, and regions throughout the genome contribute. The impacts of these additional regions are contingent on genetic background, both the interactions between alleles of a single gene and among alleles of the multiple genes that modulate phenotypes. Key genetic interactions include dominance relationships, epistatic interactions and pleiotropic constraint, including how these variants are connected in gene networks. Here, we review the role of gene interactions in generating the dramatic phenotypic evolution seen in the transition from teosinte to maize.
 </p></details><p></p>
 <details>
-<summary> [Adaptation in plant genomes: Bigger is different](https://doi.org/10.1002/ajb2.1002) [[preprint](https://doi.org/10.1101/196501)]  
+<summary> [Adaptation in plant genomes: Bigger is different](https://doi.org/10.1002/ajb2.1002) [[preprint](https://doi.org/10.1101/196501)] [[github](https://github.com/RILAB/AJB_MutationalTargetSize_GenomeSize)]  
 **W. Mei**, M. G. Stetter, D. J. Gates, M. C. Stitzer, J. Ross‐Ibarra
 </summary>
 <p style="margin-left: 30px">
@@ -474,7 +474,7 @@ Abstract unavailable.
 Abstract unavailable.
 </p></details><p></p>
 <details>
-<summary> [Parallel altitudinal clines reveal trends in adaptive evolution of genome size in Zea mays](https://doi.org/10.1371/journal.pgen.1007162) [[preprint](https://doi.org/10.1101/134528)]  
+<summary> [Parallel altitudinal clines reveal trends in adaptive evolution of genome size in Zea mays](https://doi.org/10.1371/journal.pgen.1007162) [[preprint](https://doi.org/10.1101/134528)] [[github](https://github.com/paulbilinski/GenomeSizeAnalysis)]  
 **P. Bilinski**, P. S. Albert, J. J. Berg, J. A. Birchler, ...[2 authors including **A. Lorant**]..., **J. Quezada**, K. Swarts, **J. Yang**, **J. Ross-Ibarra<sup>&dagger;</sup>**
 </summary>
 <p style="margin-left: 30px">
@@ -498,7 +498,7 @@ M. G. Stetter, D. J. Gates, **W. Mei**, **J. Ross-Ibarra<sup>&dagger;</sup>**
 Abstract unavailable.
 </p></details><p></p>
 <details>
-<summary> [Improved maize reference genome with single-molecule technologies](https://doi.org/10.1038/nature22971)  
+<summary> [Improved maize reference genome with single-molecule technologies](https://doi.org/10.1038/nature22971) [[github](https://github.com/mcstitzer/maize_v4_TE_annotation)]  
 Y. Jiao, P. Peluso, J. Shi, T. Liang, ...[20 authors including **M. R. May**, **J. Ross-Ibarra**]..., R. K. Dawe, A. Hastie, D. R. Rank, D. Ware
 </summary>
 <p style="margin-left: 30px">
@@ -519,7 +519,7 @@ Abstract Background Characterization of genetic variations in maize has been cha
 Abstract unavailable.
 </p></details><p></p>
 <details>
-<summary> [The interplay of demography and selection during maize domestication and expansion](https://doi.org/10.1186/s13059-017-1346-4) [[preprint](https://doi.org/10.1101/114579)]  
+<summary> [The interplay of demography and selection during maize domestication and expansion](https://doi.org/10.1186/s13059-017-1346-4) [[preprint](https://doi.org/10.1101/114579)] [[github](https://github.com/HuffordLab/Wang_et_al._Demography)]  
 **L. Wang**, **T. M. Beissinger**, **A. Lorant**, **C. Ross-Ibarra**, **J. Ross-Ibarra<sup>&dagger;</sup>**, M. B. Hufford<sup>&dagger;</sup>
 </summary>
 <p style="margin-left: 30px">
@@ -533,7 +533,7 @@ K. Swarts, R. M. Gutaker, B. Benz, M. Blake, ...[11 authors including **J. Ross-
 Estimating temperate adaptation in ancient maize Maize as a staple food crop in temperate North America required adaptation to a shorter growing season. On its first introduction in the southwestern United States ∼4000 years ago, maize was extensively grown in the lowlands. Cultivation in the temperate uplands did not occur for another 2000 years. Swarts et al. used ancient DNA data from 1900-year-old maize cobs found in a temperate cave in the southwestern United States and mapped the ancient flowering phenotype. The ancient maize samples were marginally adapted to temperate regions as a result of selection on standing variation. Science , this issue p. 512
 </p></details><p></p>
 <details>
-<summary> [Incomplete dominance of deleterious alleles contributes substantially to trait variation and heterosis in maize](https://doi.org/10.1371/journal.pgen.1007019) [[preprint](https://doi.org/10.1101/086132)]  
+<summary> [Incomplete dominance of deleterious alleles contributes substantially to trait variation and heterosis in maize](https://doi.org/10.1371/journal.pgen.1007019) [[preprint](https://doi.org/10.1101/086132)] [[github](https://github.com/yangjl/GERP-diallel)]  
 **J. Yang<sup>&ast;</sup><sup>&dagger;</sup>**, **S. Mezmouk<sup>&ast;</sup>**, A. Baumgarten, E. S. Buckler, K. E. Guill, M. D. McMullen, R. H. Mumm, **J. Ross-Ibarra<sup>&dagger;</sup>**
 </summary>
 <p style="margin-left: 30px">
@@ -547,7 +547,7 @@ Abstract unavailable.
 Abstract unavailable.
 </p></details><p></p>
 <details>
-<summary> [Genomic abundance is not predictive of tandem repeat localization in grass genomes](https://doi.org/10.1371/journal.pone.0177896)  
+<summary> [Genomic abundance is not predictive of tandem repeat localization in grass genomes](https://doi.org/10.1371/journal.pone.0177896) [[github](https://github.com/paulbilinski/Github_centrepeat)]  
 **P. Bilinski<sup>&dagger;</sup>**, Y. Han, **M. B. Hufford**, **A. Lorant**, P. Zhang, M. C. Estep, J. Jiang, **J. Ross-Ibarra<sup>&dagger;</sup>**
 </summary>
 <p style="margin-left: 30px">
@@ -578,7 +578,7 @@ Abstract The domesticated almond [Prunus dulcis (L.) Batsch] and peach [P. persi
 Abstract unavailable.
 </p></details><p></p>
 <details>
-<summary> [angsd ‐wrapper: utilities for analysing next‐generation sequencing data](https://doi.org/10.1111/1755-0998.12578)  
+<summary> [angsd ‐wrapper: utilities for analysing next‐generation sequencing data](https://doi.org/10.1111/1755-0998.12578) [[github](https://github.com/mojaveazure/angsd-wrapper)]  
 **A. Durvasula**, P. J. Hoffman, **T. V. Kent**, C. Liu, **T. J. Y. Kono**, P. L. Morrell<sup>&dagger;</sup>, J. Ross‐Ibarra
 </summary>
 <p style="margin-left: 30px">
@@ -675,14 +675,14 @@ P. Tiffin, **J. Ross-Ibarra**
 Abstract unavailable.
 </p></details><p></p>
 <details>
-<summary> [The Pattern and Distribution of Deleterious Mutations in Maize](https://doi.org/10.1534/g3.113.008870)  
+<summary> [The Pattern and Distribution of Deleterious Mutations in Maize](https://doi.org/10.1534/g3.113.008870) [[github](https://github.com/RILAB/siftmappR)]  
 **S. Mezmouk**, **J. Ross-Ibarra**
 </summary>
 <p style="margin-left: 30px">
 Abstract Most nonsynonymous mutations are thought to be deleterious because of their effect on protein sequence and are expected to be removed or kept at low frequency by the action of natural selection. Nonetheless, the effect of positive selection on linked sites or drift in small or inbred populations may also impact the evolution of deleterious alleles. Despite their potential to affect complex trait phenotypes, deleterious alleles are difficult to study precisely because they are often at low frequency. Here, we made use of genome-wide genotyping data to characterize deleterious variants in a large panel of maize inbred lines. We show that, despite small effective population sizes and inbreeding, most putatively deleterious SNPs are indeed at low frequencies within individual genetic groups. We find that genes associated with a number of complex traits are enriched for deleterious variants. Together, these data are consistent with the dominance model of heterosis, in which complementation of numerous low-frequency, weak deleterious variants contribute to hybrid vigor.
 </p></details><p></p>
 <details>
-<summary> [Diversity and evolution of centromere repeats in the maize genome](https://doi.org/10.1007/s00412-014-0483-8)  
+<summary> [Diversity and evolution of centromere repeats in the maize genome](https://doi.org/10.1007/s00412-014-0483-8) [[github](https://github.com/RILAB/centc_bilinski)] [[github](https://github.com/RILAB/tw_centc)]  
 **P. Bilinski**, **K. Distor**, **J. Gutierrez-Lopez**, G. M. Mendoza, J. Shi, R. K. Dawe, **J. Ross-Ibarra<sup>&dagger;</sup>**
 </summary>
 <p style="margin-left: 30px">

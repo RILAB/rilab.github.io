@@ -43,6 +43,9 @@ publications:
 
   #Maize genetic diversity is largely unstructured by human ethnolinguistic diversity in its center of origin
   - doi: 10.1073/pnas.2603915123
+    github_url:
+      - https://github.com/Snodgras/maize-human-procrustes
+      - https://github.com/liforrest6/maize-linguistics
     preprint_doi: 10.64898/2026.02.02.703385
     section: "2026"
     lab_authors:
@@ -72,6 +75,7 @@ publications:
   
   # The origins and adaptive consequences of polyploidy in a dominant prairie grass
   - preprint_doi: 10.1101/2025.11.25.690567
+    github_url: https://github.com/phillipsar2/andro_snakemake
     lab_authors:
       - A. R. Phillips
       - E. Cryan  
@@ -83,11 +87,17 @@ publications:
 
   #The incomplete dominance of gene expression controlled by trans-eQTL hotspots contributes to heterosis in maize
   - doi: 10.1038/s41467-026-72804-y
+    github_url:
+      - https://github.com/GenXu1/Maize_Expression_Dominance
+      - https://github.com/yunhuiqistat/TwoStageLRT
     preprint_doi: 10.1101/2025.11.03.686376
     lab_authors:
   
   #Genome-wide selection on transposable elements in maize
   - preprint_doi: 10.1101/2025.09.16.676665
+    github_url:
+      - https://github.com/beibeiliu1008/TE_Evo
+      - https://github.com/reginaanne/transposable_element_ages_selection
     lab_authors:
       - B. Liu
       - R. A. Fairbanks
@@ -98,6 +108,7 @@ publications:
   #HERITABILITY AND QTL MAPPING OF AERIAL ROOTS AND OTHER YIELD COMPONENT TRAITS WITH IMPLICATIONS FOR N2 FIXATION IN ZEA MAYS
   # Published 2026; no journal DOI yet. Swap to `doi:` (keep preprint_doi) once available.
   - preprint_doi: 10.1101/2025.09.10.675198
+    github_url: https://github.com/daodonnell12/qtl-aerial-roots-yield-traits-zea-mays
     section: "2026"
     title: "Heritability and QTL mapping of aerial roots and other yield component traits with implications for N2 fixation in Zea mays"
     lab_authors:
@@ -112,6 +123,7 @@ publications:
   # Two teosintes made modern maize
   # Authors: Ning Yang, Yuebin Wang, Xiangguo Liu, Minliang Jin, Miguel Vallebueno-Estrada, Erin Calfee, Lu Chen, Brian P. Dilkes, Songtao Gui, Xingming Fan, Thomas K. Harper, Douglas J. Kennett, Wenqiang Li, Yanli Lu, Junqiang Ding, Ziqi Chen, Jingyun Luo, Sowmya Mambakkam, Mitra Menon, Samantha Snodgrass, Carl Veller, Shenshen Wu, Siying Wu, Lin Zhuo, Yingjie Xiao, Xiaohong Yang, Michelle C. Stitzer, Daniel Runcie, Jianbing Yan, Jeffrey Ross-Ibarra
   - doi: 10.1126/science.adg8940
+    github_url: https://github.com/rossibarra/maize_origins
     preprint_doi: 10.1101/2023.01.31.526540
     lab_authors:
       - N. Yang
@@ -130,6 +142,7 @@ publications:
   # De novo assembly, annotation, and comparative analysis of 26 diverse maize genomes
   # Authors: Matthew B. Hufford, Arun S. Seetharam, Margaret R. Woodhouse, Kapeel M. Chougule, Shujun Ou, Jianing Liu, William A. Ricci, Tingting Guo, Andrew Olson, Yinjie Qiu, Rafael Della Coletta, Silas Tittes, Asher I. Hudson, Alexandre P. Marand, Sharon Wei, Zhenyuan Lu, Bo Wang, Marcela K. Tello-Ruiz, Rebecca D. Piri, Na Wang, Dong won Kim, Yibing Zeng, Christine H. O’Connor, Xianran Li, Amanda M. Gilbert, Erin Baggs, Ksenia V. Krasileva, John L. Portwood, Ethalinda K. S. Cannon, Carson M. Andorf, Nancy Manchanda, Samantha J. Snodgrass, David E. Hufnagel, Qiuhan Jiang, Sarah Pedersen, Michael L. Syring, David A. Kudrna, Victor Llaca, Kevin Fengler, Robert J. Schmitz, Jeffrey Ross-Ibarra, Jianming Yu, Jonathan I. Gent, Candice N. Hirsch, Doreen Ware, R. Kelly Dawe
   - doi: 10.1126/science.abg5289
+    github_url: https://github.com/HuffordLab/NAM-genomes
     preprint_doi: 10.1101/2021.01.14.426684
     lab_authors:
       - S. Tittes
@@ -154,6 +167,7 @@ publications:
   # Adaptation in plant genomes: Bigger is different
   # Authors: Wenbin Mei, Markus G. Stetter, Daniel J. Gates, Michelle C. Stitzer, Jeffrey Ross‐Ibarra
   - doi: 10.1002/ajb2.1002
+    github_url: https://github.com/RILAB/AJB_MutationalTargetSize_GenomeSize
     preprint_doi: 10.1101/196501
     lab_authors:
       - W. Mei
@@ -178,6 +192,12 @@ publications:
   # Genetic variation at transcription factor binding sites largely explains phenotypic heritability in maize
   # Authors: Julia Engelhorn, Samantha J. Snodgrass, Amelie Kok, Arun S. Seetharam, Michael Schneider, Tatjana Kiwit, Ayush Singh, Michael Banf, Duong Thi Hai Doan, Merritt Khaipho-Burch, Daniel E. Runcie, Victor A. Sánchez-Camargo, Rechien Bader, J. Vladimir Torres-Rodriguez, Guangchao Sun, Maike Stam, Fabio Fiorani, Sebastian Beier, James C. Schnable, Hank W. Bass, Matthew B. Hufford, Benjamin Stich, Wolf B. Frommer, Jeffrey Ross-Ibarra, Thomas Hartwig
   - doi: 10.1038/s41588-025-02246-7
+    github_url:
+      - https://github.com/jengelhorn/AS-MOA
+      - https://github.com/jengelhorn/AS-RNAseq
+      - https://github.com/Snodgras/MOA_Analysis
+      - https://github.com/corn2code/bQTL
+      - https://github.com/Ako31415/FIND-CIS-analysis
     preprint_doi: 10.1101/2023.08.08.551183
     lab_authors:
       - S. J. Snodgrass
@@ -185,6 +205,7 @@ publications:
   # A happy accident: a novel turfgrass reference genome
   # Authors: Alyssa R Phillips, Arun S Seetharam, Patrice S Albert, Taylor AuBuchon-Elder, James A Birchler, Edward S Buckler, Lynn J Gillespie, Matthew B Hufford, Victor Llaca, Maria Cinta Romay, Robert J Soreng, Elizabeth A Kellogg, Jeffrey Ross-Ibarra
   - doi: 10.1093/g3journal/jkad073
+    github_url: https://github.com/phillipsar2/poa_genome
     preprint_doi: 10.1101/2022.03.08.483531
     lab_authors:
       - A. R. Phillips
@@ -220,6 +241,7 @@ publications:
   # Improved maize reference genome with single-molecule technologies
   # Authors: Yinping Jiao, Paul Peluso, Jinghua Shi, Tiffany Liang, Michelle C. Stitzer, Bo Wang, Michael S. Campbell, Joshua C. Stein, Xuehong Wei, Chen-Shan Chin, Katherine Guill, Michael Regulski, Sunita Kumari, Andrew Olson, Jonathan Gent, Kevin L. Schneider, Thomas K. Wolfgruber, Michael R. May, Nathan M. Springer, Eric Antoniou, W. Richard McCombie, Gernot G. Presting, Michael McMullen, Jeffrey Ross-Ibarra, R. Kelly Dawe, Alex Hastie, David R. Rank, Doreen Ware
   - doi: 10.1038/nature22971
+    github_url: https://github.com/mcstitzer/maize_v4_TE_annotation
     lab_authors:
       - M. Stitzer
       - M. R. May
@@ -259,6 +281,7 @@ publications:
   # Genome sequencing reveals evidence of adaptive variation in the genus Zea
   # Authors: Lu Chen, Jingyun Luo, Minliang Jin, Ning Yang, Xiangguo Liu, Yong Peng, Wenqiang Li, Alyssa Phillips, Brenda Cameron, Julio S. Bernal, Rubén Rellán-Álvarez, Ruairidh J. H. Sawers, Qing Liu, Yuejia Yin, Xinnan Ye, Jiali Yan, Qinghua Zhang, Xiaoting Zhang, Shenshen Wu, Songtao Gui, Wenjie Wei, Yuebin Wang, Yun Luo, Chenglin Jiang, Min Deng, Min Jin, Liumei Jian, Yanhui Yu, Maolin Zhang, Xiaohong Yang, Matthew B. Hufford, Alisdair R. Fernie, Marilyn L. Warburton, Jeffrey Ross-Ibarra, Jianbing Yan
   - doi: 10.1038/s41588-022-01184-y
+    github_url: https://github.com/conniecl/Zea_genus
     preprint_doi: 10.1101/2022.06.03.494450
     corresponding_authors:
       - J. Ross-Ibarra
@@ -268,6 +291,7 @@ publications:
   # The genomic ecosystem of transposable elements in maize
   # Authors: Michelle C. Stitzer, Sarah N. Anderson, Nathan M. Springer, Jeffrey Ross-Ibarra
   - doi: 10.1371/journal.pgen.1009768
+    github_url: https://github.com/mcstitzer/maize_genomic_ecosystem
     preprint_doi: 10.1101/559922
     lab_authors:
       - M. C. Stitzer
@@ -288,11 +312,13 @@ publications:
   # Allele-specific Expression Reveals Multiple Paths to Highland Adaptation in Maize
   # Authors: Haixiao Hu, Taylor Crow, Saghi Nojoomi, Aimee J Schulz, Juan M Estévez-Palmas, Matthew B Hufford, Sherry Flint-Garcia, Ruairidh Sawers, Rubén Rellán-Álvarez, Jeffrey Ross-Ibarra, Daniel E Runcie
   - doi: 10.1093/molbev/msac239
+    github_url: https://github.com/hh622/Maize_Highland_Adaptation_allele_specific_expression
     preprint_doi: 10.1101/2022.07.15.500250
 
   # Controlling for Variable Transposition Rate with an Age-Adjusted Site Frequency Spectrum
   # Authors: Robert Horvath, Mitra Menon, Michelle Stitzer, Jeffrey Ross-Ibarra
   - doi: 10.1093/gbe/evac016
+    github_url: https://github.com/Roberthorv/age-adjusted_site_frequency_spectrum
     preprint_doi: 10.1101/2021.08.16.456262
     lab_authors:
       - R. Horvath
@@ -349,6 +375,7 @@ publications:
   # Modeling allelic diversity of multiparent mapping populations affects detection of quantitative trait loci
   # Authors: Sarah G Odell, Asher I Hudson, Sébastien Praud, Pierre Dubreuil, Marie-Hélène Tixier, Jeffrey Ross-Ibarra, Daniel E Runcie
   - doi: 10.1093/g3journal/jkac011
+    github_url: https://github.com/sarahodell/magicsim
     preprint_doi: 10.1101/2021.07.14.452335
     lab_authors:
       - S. G. Odell
@@ -367,6 +394,7 @@ publications:
   # Detecting Adaptive Differentiation in Structured Populations with Genomic Data and Common Gardens
   # Authors: Emily B Josephs, Jeremy J Berg, Jeffrey Ross-Ibarra, Graham Coop
   - doi: 10.1534/genetics.118.301786
+    github_url: https://github.com/emjosephs/qpc-maize
     preprint_doi: 10.1101/368506
     lab_authors:
       - E. B. Josephs
@@ -389,6 +417,9 @@ publications:
   # Evolutionary and functional genomics of DNA methylation in maize domestication and improvement
   # Authors: Gen Xu, Jing Lyu, Qing Li, Han Liu, Dafang Wang, Mei Zhang, Nathan M. Springer, Jeffrey Ross-Ibarra, Jinliang Yang
   - doi: 10.1038/s41467-020-19333-4
+    github_url:
+      - https://github.com/jyanglab/msfs_teo
+      - https://github.com/rossibarra/MCMCBC
     preprint_doi: 10.1101/2020.03.13.991117
 
   # Feeding the future
@@ -398,11 +429,13 @@ publications:
   # An adaptive teosinte mexicana introgression modulates phosphatidylcholine levels and is associated with maize flowering time
   # Authors: Allison C. Barnes, Fausto Rodríguez-Zapata, Karla A. Juárez-Núñez, Daniel J. Gates, Garrett M. Janzen, Andi Kur, Li Wang, Sarah E. Jensen, Juan M. Estévez-Palmas, Taylor M. Crow, Heli S. Kavi, Hannah D. Pil, Ruthie L. Stokes, Kevan T. Knizner, Maria R. Aguilar-Rangel, Edgar Demesa-Arévalo, Tara Skopelitis, Sergio Pérez-Limón, Whitney L. Stutts, Peter Thompson, Yu-Chun Chiu, David Jackson, David C. Muddiman, Oliver Fiehn, Daniel Runcie, Edward S. Buckler, Jeffrey Ross-Ibarra, Matthew B. Hufford, Ruairidh J. H. Sawers, Rubén Rellán-Álvarez
   - doi: 10.1073/pnas.2100036119
+    github_url: https://github.com/sawers-rellan-labs/High-PC1-paper
     preprint_doi: 10.1101/2021.01.25.426574
 
   # The interplay of demography and selection during maize domestication and expansion
   # Authors: Li Wang, Timothy M. Beissinger, Anne Lorant, Claudia Ross-Ibarra, Jeffrey Ross-Ibarra, Matthew B. Hufford
   - doi: 10.1186/s13059-017-1346-4
+    github_url: https://github.com/HuffordLab/Wang_et_al._Demography
     preprint_doi: 10.1101/114579
     lab_authors:
       - L. Wang
@@ -416,6 +449,7 @@ publications:
   # Genomic insights into historical improvement of heterotic groups during modern hybrid maize breeding
   # Authors: Chunhui Li, Honghui Guan, Xin Jing, Yaoyao Li, Baobao Wang, Yongxiang Li, Xuyang Liu, Dengfeng Zhang, Cheng Liu, Xiaoqing Xie, Haiyan Zhao, Yanbo Wang, Jingbao Liu, Panpan Zhang, Guanghui Hu, Guoliang Li, Suiyan Li, Dequan Sun, Xiaoming Wang, Yunsu Shi, Yanchun Song, Chengzhi Jiao, Jeffrey Ross-Ibarra, Yu Li, Tianyu Wang, Haiyang Wang
   - doi: 10.1038/s41477-022-01190-2
+    github_url: https://github.com/jasongit0311/maize_for_Li
     corresponding_authors:
       - J. Ross-Ibarra
       - H. Wang
@@ -425,6 +459,7 @@ publications:
   # Transposable elements contribute to dynamic genome content in maize
   # Authors: Sarah N. Anderson, Michelle C. Stitzer, Alex B. Brohammer, Peng Zhou, Jaclyn M. Noshay, Christine H. O'Connor, Cory D. Hirsch, Jeffrey Ross‐Ibarra, Candice N. Hirsch, Nathan M. Springer
   - doi: 10.1111/tpj.14489
+    github_url: https://github.com/SNAnderson/maizeTE_variation
     preprint_doi: 10.1101/547398
     lab_authors:
       - M.C. Stitzer
@@ -436,6 +471,7 @@ publications:
   # Teosinte Pollen Drive guides maize diversification and domestication by RNAi
   # Authors: Benjamin Berube, Evan Ernst, Jonathan Cahn, Benjamin Roche, Cristiane de Santis Alves, Jason Lynn, Armin Scheben, Daniel Grimanelli, Adam Siepel, Jeffrey Ross-Ibarra, Jerry Kermicle, Robert A. Martienssen
   - doi: 10.1038/s41586-024-07788-0
+    github_url: https://github.com/martienssenlab/TPD-manuscript
     preprint_doi: 10.1101/2023.07.12.548689
     
   # Plant domestication revisited: Genomic insights into origins, mechanisms, and convergent evolution
@@ -489,6 +525,7 @@ publications:
   # Comparative evolutionary genetics of deleterious load in sorghum and maize
   # Authors: Roberto Lozano, Elodie Gazave, Jhonathan P. R. dos Santos, Markus G. Stetter, Ravi Valluru, Nonoy Bandillo, Samuel B. Fernandes, Patrick J. Brown, Nadia Shakoor, Todd C. Mockler, Elizabeth A. Cooper, M. Taylor Perkins, Edward S. Buckler, Jeffrey Ross-Ibarra, Michael A. Gore
   - doi: 10.1038/s41477-020-00834-5
+    github_url: https://github.com/GoreLab/Sorghum-HapMap
     preprint_doi: 10.1101/777623
     lab_authors:
       - M. G. Stetter
@@ -505,6 +542,7 @@ publications:
   # Selective sorting of ancestral introgression in maize and teosinte along an elevational cline
   # Authors: Erin Calfee, Daniel Gates, Anne Lorant, M. Taylor Perkins, Graham Coop, Jeffrey Ross-Ibarra
   - doi: 10.1371/journal.pgen.1009810
+    github_url: https://github.com/ecalfee/hilo
     preprint_doi: 10.1101/2021.03.05.434040
     lab_authors:
       - D. Gates
@@ -553,6 +591,7 @@ publications:
   # Parallel altitudinal clines reveal trends in adaptive evolution of genome size in Zea mays
   # Authors: Paul Bilinski, Patrice S. Albert, Jeremy J. Berg, James A. Birchler, Mark N. Grote, Anne Lorant, Juvenal Quezada, Kelly Swarts, Jinliang Yang, Jeffrey Ross-Ibarra
   - doi: 10.1371/journal.pgen.1007162
+    github_url: https://github.com/paulbilinski/GenomeSizeAnalysis
     preprint_doi: 10.1101/134528
     lab_authors:
       - P. Bilinski
@@ -585,6 +624,7 @@ publications:
   # Conflict over fertilization underlies the transient evolution of reinforcement
   # Authors: Catherine A. Rushworth, Alison M. Wardlaw, Jeffrey Ross-Ibarra, Yaniv Brandvain
   - doi: 10.1371/journal.pbio.3001814
+    github_url: https://github.com/carushworth/gameto-theory
     preprint_doi: 10.1101/2020.11.10.377481
     lab_authors:
       - C. A. Rushworth
@@ -605,6 +645,7 @@ publications:
   # angsd ‐wrapper: utilities for analysing next‐generation sequencing data
   # Authors: Arun Durvasula, Paul J. Hoffman, Tyler V. Kent, Chaochih Liu, Thomas J. Y. Kono, Peter L. Morrell, Jeffrey Ross‐Ibarra
   - doi: 10.1111/1755-0998.12578
+    github_url: https://github.com/mojaveazure/angsd-wrapper
     lab_authors:
       - A. Durvasula
       - T. V. Kent
@@ -622,6 +663,7 @@ publications:
   # Environmental data provide marginal benefit for predicting climate adaptation
   # Authors: Forrest Li, Daniel J. Gates, Edward S. Buckler, Matthew B. Hufford, Garrett M. Janzen, Rubén Rellán-Álvarez, Fausto Rodríguez-Zapata, J. Alberto Romero Navarro, Ruairidh J. H. Sawers, Samantha J. Snodgrass, Kai Sonder, Martha C. Willcox, Sarah J. Hearne, Jeffrey Ross-Ibarra, Daniel E. Runcie
   - doi: 10.1371/journal.pgen.1011714
+    github_url: https://github.com/liforrest6/SeeD
     lab_authors:
       - D. J. Gates
       - F. Li
@@ -647,12 +689,18 @@ publications:
   # The Pattern and Distribution of Deleterious Mutations in Maize
   # Authors: Sofiane Mezmouk, Jeffrey Ross-Ibarra
   - doi: 10.1534/g3.113.008870
+    github_url: https://github.com/RILAB/siftmappR
     lab_authors:
       - S. Mezmouk
 
   # The population genetics of convergent adaptation in maize and teosinte is not locally restricted
   # Authors: Silas Tittes, Anne Lorant, Sean P McGinty, James B Holland, Jose de Jesus Sánchez-González, Arun Seetharam, Maud Tenaillon, Jeffrey Ross-Ibarra
   - doi: 10.7554/eLife.92405
+    github_url:
+      - https://github.com/silastittes/parv_local
+      - https://github.com/silastittes/cds_fold
+      - https://github.com/silastittes/sweep_regions
+      - https://github.com/silastittes/ms_sub
     preprint_doi: 10.1101/2021.09.09.459637
     lab_authors:
       - S. Tittes
@@ -665,6 +713,7 @@ publications:
   # The genomic signature of wild-to-crop introgression during the domestication of scarlet runner bean ( Phaseolus coccineus L.)
   # Authors: Azalea Guerra-García, Idalia C. Rojas-Barrera, Jeffrey Ross-Ibarra, Roberto Papa, Daniel Piñero
   - doi: 10.1002/evl3.285
+    github_url: https://github.com/AzaleaGuerra/Wild-to-crop_introgression_Pcocci
     preprint_doi: 10.1101/2021.02.03.429668
 
   # Evolutionary Responses to Conditionality in Species Interactions across Environmental Gradients
@@ -679,6 +728,7 @@ publications:
   # Dynamic Patterns of Transcript Abundance of Transposable Element Families in Maize
   # Authors: Sarah N Anderson, Michelle C Stitzer, Peng Zhou, Jeffrey Ross-Ibarra, Cory D Hirsch, Nathan M Springer
   - doi: 10.1534/g3.119.400431
+    github_url: https://github.com/SNAnderson/maizeTEexpression
     preprint_doi: 10.1101/668558
     lab_authors:
       - M. C. Stitzer
@@ -714,6 +764,7 @@ publications:
   # Selective Loss of Diversity in Doubled-Haploid Lines from European Maize Landraces
   # Authors: Leo Zeitler, Jeffrey Ross-Ibarra, Markus G Stetter
   - doi: 10.1534/g3.120.401196
+    github_url: https://github.com/LZeitler/eurodh-scripts
     preprint_doi: 10.1101/817791
     lab_authors:
       - L. Zeitler
@@ -741,6 +792,9 @@ publications:
   # Extensive genome evolution distinguishes maize within a stable tribe of grasses
   # Authors: Michelle C. Stitzer, Arun S. Seetharam, Armin Scheben, Sheng-Kai Hsu, Aimee J. Schulz, Taylor M. AuBuchon-Elder, Mohamed El-Walid, Taylor H. Ferebee, Charles O. Hale, Thuy La, Zong-Yan Liu, Sarah J. McMorrow, Patrick Minx, Alyssa R. Phillips, Michael L. Syring, Travis Wrightsman, Jingjing Zhai, Rémy Pasquet, Christine A. McAllister, Simon T. Malcomber, Paweena Traiperm, Daniel J. Layton, Jinshun Zhong, Denise E. Costich, R. Kelly Dawe, Kevin Fengler, Charlotte Harris, Zach Irelan, Victor Llaca, Praveena Parakkal, Gina Zastrow-Hayes, Margaret R. Woodhouse, Ethalinda K. Cannon, John L. Portwood, Carson M. Andorf, Patrice S. Albert, James A. Birchler, Adam Siepel, Jeffrey Ross-Ibarra, M. Cinta Romay, Elizabeth A. Kellogg, Edward S. Buckler, Matthew B. Hufford
   - preprint_doi: 10.1101/2025.01.22.633974
+    github_url:
+      - https://github.com/HuffordLab/panand_genome_evolution
+      - https://github.com/mcstitzer/panand_assemblies
     lab_authors:
       - A. R. Phillips
 
@@ -787,6 +841,7 @@ publications:
   # Incomplete dominance of deleterious alleles contributes substantially to trait variation and heterosis in maize
   # Authors: Jinliang Yang, Sofiane Mezmouk, Andy Baumgarten, Edward S. Buckler, Katherine E. Guill, Michael D. McMullen, Rita H. Mumm, Jeffrey Ross-Ibarra
   - doi: 10.1371/journal.pgen.1007019
+    github_url: https://github.com/yangjl/GERP-diallel
     preprint_doi: 10.1101/086132
     lab_authors:
       - S. Mezmouk
@@ -806,6 +861,7 @@ publications:
   # Conserved noncoding sequences provide insights into regulatory sequence and loss of gene expression in maize
   # Authors: Baoxing Song, Edward S. Buckler, Hai Wang, Yaoyao Wu, Evan Rees, Elizabeth A. Kellogg, Daniel J. Gates, Merritt Khaipho-Burch, Peter J. Bradbury, Jeffrey Ross-Ibarra, Matthew B. Hufford, M. Cinta Romay
   - doi: 10.1101/gr.266528.120
+    github_url: https://github.com/baoxingsong/dCNS
 
   # Domestication reshaped the genetic basis of inbreeding depression in a maize landrace compared to its wild relative, teosinte
   # Authors: Luis Fernando Samayoa, Bode A. Olukolu, Chin Jian Yang, Qiuyue Chen, Markus G. Stetter, Alessandra M. York, Jose de Jesus Sanchez-Gonzalez, Jeffrey C. Glaubitz, Peter J. Bradbury, Maria Cinta Romay, Qi Sun, Jinliang Yang, Jeffrey Ross-Ibarra, Edward S. Buckler, John F. Doebley, James B. Holland
@@ -818,6 +874,9 @@ publications:
   # Diversity and evolution of centromere repeats in the maize genome
   # Authors: Paul Bilinski, Kevin Distor, Jose Gutierrez-Lopez, Gabriela Mendoza Mendoza, Jinghua Shi, R. Kelly Dawe, Jeffrey Ross-Ibarra
   - doi: 10.1007/s00412-014-0483-8
+    github_url:
+      - https://github.com/RILAB/centc_bilinski
+      - https://github.com/RILAB/tw_centc
     lab_authors:
       - P. Bilinski
       - K. Distor
@@ -922,6 +981,7 @@ publications:
   # Characterization of introgression from the teosinte Zea mays ssp. mexicana to Mexican highland maize
   # Authors: Eric Gonzalez-Segovia, Sergio Pérez-Limon, G. Carolina Cíntora-Martínez, Alejandro Guerrero-Zavala, Garrett M. Janzen, Matthew B. Hufford, Jeffrey Ross-Ibarra, Ruairidh J. H. Sawers
   - doi: 10.7717/peerj.6815
+    github_url: https://github.com/ericgonzalezs/Characterization_of_introgression_from_Zea_mays_ssp._mexicana_to_Mexican_highland_maize
 
   # High Quality Maize Centromere 10 Sequence Reveals Evidence of Frequent Recombination Events
   # Authors: Thomas K. Wolfgruber, Megan M. Nakashima, Kevin L. Schneider, Anupma Sharma, Zidian Xie, Patrice S. Albert, Ronghui Xu, Paul Bilinski, R. Kelly Dawe, Jeffrey Ross-Ibarra, James A. Birchler, Gernot G. Presting
@@ -997,6 +1057,7 @@ publications:
   # Genomic abundance is not predictive of tandem repeat localization in grass genomes
   # Authors: Paul Bilinski, Yonghua Han, Matthew B. Hufford, Anne Lorant, Pingdong Zhang, Matt C. Estep, Jiming Jiang, Jeffrey Ross-Ibarra
   - doi: 10.1371/journal.pone.0177896
+    github_url: https://github.com/paulbilinski/Github_centrepeat
     lab_authors:
       - P. Bilinski
       - A. Lorant
